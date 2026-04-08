@@ -1,0 +1,4 @@
+Furdin/
+__pycache__/
+*.pyc
+*.xlsx
